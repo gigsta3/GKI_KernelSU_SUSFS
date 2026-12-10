@@ -1,4 +1,5 @@
 <div align="center">
+THIS IS JUST FOR MY BUILD, THNX!
 
 # Wild Kernels for Android devices running GKI 2.0 (5.10+)
 
